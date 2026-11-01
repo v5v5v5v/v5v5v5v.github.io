@@ -105,6 +105,7 @@ codewhale app-server --http
 |   IINA    |   播放视频软件   |
 | PlayCover | 在Mac上玩iOS游戏 |
 | Snipaste  |     截图软件     |
+|   Filee   |     格式转换     |
 
 ## Homebrew
 
